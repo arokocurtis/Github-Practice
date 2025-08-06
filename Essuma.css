@@ -1,0 +1,268 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0b0b0b;
+  color: white;
+  padding: 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.card-row {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 16px;
+  padding-bottom: 10px;
+}
+.card {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card.tall {
+  height: 240px;
+  min-width: 160px;
+  background-image: url(télécharger\ \(6\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.card.tall:hover {
+transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-row.small .card {
+  height: 120px;
+  min-width: 160px;
+}
+
+div.card {
+  background-image: url("images/background.jpeg");
+}
+.card-pip {
+height: 240px;
+  min-width: 450px;
+  background-image: url(télécharger.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-pip:hover {
+transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.pop {
+  text-align: center;
+  color: red;
+}
+.card-NK {
+  height: 240px;
+  min-width: 450px;
+  background-image: url(télécharger\ \(6\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-NK:hover  {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+
+.card-pep {
+ height: 240px;
+  min-width: 450px;
+  background-image: url(télécharger\ \(1\).webp);
+  background-repeat: no-repeat;
+  background-size: cover; 
+}
+.card-pep:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pap {
+   height: 240px;
+  min-width: 450px;
+  background-image: url(télécharger\ \(2\).webp);
+  background-repeat: no-repeat;
+  background-size: cover; 
+}
+.card.pap:hover {
+transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pes {
+   height: 240px;
+  min-width: 450px;
+  background-image: url(OIP.webp);
+  background-repeat: no-repeat;
+  background-size: cover; 
+}
+.card-pes:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pos {
+flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  background-image: url(OIP\ \(2\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-pos:hover {
+    transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pis {
+flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  background-image: url(OIP\ \(3\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-pis:hover {
+     transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pus {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  background-image: url(OIP\ \(1\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-pus:hover {
+      transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pat {
+flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  background-image: url(télécharger\ \(3\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-pat:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-pit {
+flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  background-image: url(télécharger\ \(5\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-pit:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
+.card-put {
+flex: 0 0 auto;
+  scroll-snap-align: start;
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 160px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  background-image: url(télécharger\ \(4\).webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card-put:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+  cursor: pointer;
+}
